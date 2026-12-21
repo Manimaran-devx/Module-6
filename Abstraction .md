@@ -1,4 +1,3 @@
-<img width="1398" height="896" alt="image" src="https://github.com/user-attachments/assets/f3e3097a-00d1-4328-af88-b492c12deffd" /># 🐍 Python OOP: Abstract Class & Method Example
 
 ## 🎯 AIM
 
